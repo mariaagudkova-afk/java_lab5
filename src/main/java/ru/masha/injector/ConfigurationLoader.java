@@ -10,8 +10,7 @@ import java.util.Properties;
  * Файл ищется в classpath. Формат записей:
  * full.interface.Name=full.implementation.ClassName
  *
- * @author Masha
- * @version 1.0
+
  */
 public class ConfigurationLoader {
 
